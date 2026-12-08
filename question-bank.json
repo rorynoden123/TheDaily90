@@ -2448,6 +2448,860 @@
         "https://www.uefa.com/uefachampionsleague/news/028e-1b0b073031ef-cb7193efc2dc-1000--2023-24-team-of-the-season/"
       ],
       "position": "RW"
+    },
+    {
+      "id": "easyE01",
+      "prompt": "Name a club that won the Premier League between 1992/93 and 2024/25.",
+      "answers": [
+        {
+          "name": "Manchester United",
+          "rarity": 10,
+          "aliases": [
+            "Man Utd",
+            "Man United",
+            "MUFC"
+          ]
+        },
+        {
+          "name": "Manchester City",
+          "rarity": 10,
+          "aliases": [
+            "Man City",
+            "MCFC"
+          ]
+        },
+        {
+          "name": "Arsenal",
+          "rarity": 10,
+          "aliases": [
+            "AFC"
+          ]
+        },
+        {
+          "name": "Liverpool",
+          "rarity": 10,
+          "aliases": [
+            "LFC"
+          ]
+        },
+        {
+          "name": "Chelsea",
+          "rarity": 25,
+          "aliases": [
+            "CFC"
+          ]
+        },
+        {
+          "name": "Leicester City",
+          "rarity": 65,
+          "aliases": [
+            "Leicester",
+            "LCFC"
+          ]
+        },
+        {
+          "name": "Blackburn Rovers",
+          "rarity": 100,
+          "aliases": [
+            "Blackburn",
+            "Rovers"
+          ]
+        }
+      ],
+      "region": "English football",
+      "source_urls": [
+        "https://www.premierleague.com/en/premier-league-explained"
+      ]
+    },
+    {
+      "id": "easyE02",
+      "prompt": "Name a player who won or shared the Premier League Golden Boot from 2015/16 to 2024/25.",
+      "answers": [
+        {
+          "name": "Erling Haaland",
+          "rarity": 10,
+          "aliases": [
+            "Haaland"
+          ]
+        },
+        {
+          "name": "Mohamed Salah",
+          "rarity": 10,
+          "aliases": [
+            "Salah",
+            "Mo Salah"
+          ]
+        },
+        {
+          "name": "Harry Kane",
+          "rarity": 25,
+          "aliases": [
+            "Kane"
+          ]
+        },
+        {
+          "name": "Son Heung-min",
+          "rarity": 50,
+          "aliases": [
+            "Son",
+            "Heung Min Son"
+          ]
+        },
+        {
+          "name": "Jamie Vardy",
+          "rarity": 65,
+          "aliases": [
+            "Vardy"
+          ]
+        },
+        {
+          "name": "Sadio Mané",
+          "rarity": 85,
+          "aliases": [
+            "Mane"
+          ]
+        },
+        {
+          "name": "Pierre-Emerick Aubameyang",
+          "rarity": 100,
+          "aliases": [
+            "Aubameyang",
+            "Auba"
+          ]
+        }
+      ],
+      "region": "English football",
+      "source_urls": [
+        "https://www.premierleague.com/en/news/1206108/premier-league-golden-boot-award-winners"
+      ]
+    },
+    {
+      "id": "easyE03",
+      "prompt": "Name a club that won the FA Cup between 1993 and 2025.",
+      "answers": [
+        {
+          "name": "Arsenal",
+          "rarity": 10,
+          "aliases": []
+        },
+        {
+          "name": "Manchester United",
+          "rarity": 10,
+          "aliases": [
+            "Man United",
+            "Man Utd",
+            "MUFC"
+          ]
+        },
+        {
+          "name": "Manchester City",
+          "rarity": 10,
+          "aliases": [
+            "Man City",
+            "MCFC"
+          ]
+        },
+        {
+          "name": "Chelsea",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Liverpool",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Crystal Palace",
+          "rarity": 50,
+          "aliases": [
+            "Palace",
+            "CPFC"
+          ]
+        },
+        {
+          "name": "Leicester City",
+          "rarity": 65,
+          "aliases": [
+            "Leicester"
+          ]
+        },
+        {
+          "name": "Wigan Athletic",
+          "rarity": 85,
+          "aliases": [
+            "Wigan"
+          ]
+        },
+        {
+          "name": "Everton",
+          "rarity": 85,
+          "aliases": []
+        },
+        {
+          "name": "Portsmouth",
+          "rarity": 100,
+          "aliases": [
+            "Pompey"
+          ]
+        }
+      ],
+      "region": "English football",
+      "source_urls": [
+        "https://news.bet365.com/en-gb/article/fa-cup-finals-previous-winners/2023051914152813249"
+      ]
+    },
+    {
+      "id": "easyE04",
+      "prompt": "Name a club that won the League Cup between 2010 and 2025.",
+      "answers": [
+        {
+          "name": "Manchester City",
+          "rarity": 10,
+          "aliases": [
+            "Man City",
+            "MCFC"
+          ]
+        },
+        {
+          "name": "Manchester United",
+          "rarity": 10,
+          "aliases": [
+            "Man United",
+            "Man Utd",
+            "MUFC"
+          ]
+        },
+        {
+          "name": "Liverpool",
+          "rarity": 10,
+          "aliases": [
+            "LFC"
+          ]
+        },
+        {
+          "name": "Chelsea",
+          "rarity": 25,
+          "aliases": [
+            "CFC"
+          ]
+        },
+        {
+          "name": "Newcastle United",
+          "rarity": 50,
+          "aliases": [
+            "Newcastle",
+            "NUFC"
+          ]
+        },
+        {
+          "name": "Swansea City",
+          "rarity": 85,
+          "aliases": [
+            "Swansea",
+            "Swans"
+          ]
+        },
+        {
+          "name": "Birmingham City",
+          "rarity": 100,
+          "aliases": [
+            "Birmingham",
+            "Blues"
+          ]
+        }
+      ],
+      "region": "English football",
+      "source_urls": [
+        "https://www.reuters.com/sports/soccer/list-english-league-cup-winners-2025-03-16/"
+      ]
+    },
+    {
+      "id": "easyE05",
+      "prompt": "Name a club that won a Championship play-off final between 2015 and 2025.",
+      "answers": [
+        {
+          "name": "Sunderland",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Aston Villa",
+          "rarity": 25,
+          "aliases": [
+            "Villa",
+            "AVFC"
+          ]
+        },
+        {
+          "name": "Nottingham Forest",
+          "rarity": 25,
+          "aliases": [
+            "Forest",
+            "Notts Forest",
+            "Nottm Forest"
+          ]
+        },
+        {
+          "name": "Fulham",
+          "rarity": 50,
+          "aliases": []
+        },
+        {
+          "name": "Brentford",
+          "rarity": 50,
+          "aliases": []
+        },
+        {
+          "name": "Luton Town",
+          "rarity": 65,
+          "aliases": [
+            "Luton"
+          ]
+        },
+        {
+          "name": "Southampton",
+          "rarity": 65,
+          "aliases": [
+            "Saints"
+          ]
+        },
+        {
+          "name": "Norwich City",
+          "rarity": 85,
+          "aliases": [
+            "Norwich"
+          ]
+        },
+        {
+          "name": "Hull City",
+          "rarity": 85,
+          "aliases": [
+            "Hull"
+          ]
+        },
+        {
+          "name": "Huddersfield Town",
+          "rarity": 100,
+          "aliases": [
+            "Huddersfield"
+          ]
+        }
+      ],
+      "region": "English football",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/EFL_Championship_play-offs"
+      ]
+    },
+    {
+      "id": "easyE06",
+      "prompt": "Name a club that played in the first Premier League season (1992/93).",
+      "answers": [
+        {
+          "name": "Arsenal",
+          "rarity": 10,
+          "aliases": []
+        },
+        {
+          "name": "Aston Villa",
+          "rarity": 25,
+          "aliases": [
+            "Villa"
+          ]
+        },
+        {
+          "name": "Blackburn Rovers",
+          "rarity": 65,
+          "aliases": [
+            "Blackburn"
+          ]
+        },
+        {
+          "name": "Chelsea",
+          "rarity": 10,
+          "aliases": []
+        },
+        {
+          "name": "Coventry City",
+          "rarity": 85,
+          "aliases": [
+            "Coventry"
+          ]
+        },
+        {
+          "name": "Crystal Palace",
+          "rarity": 50,
+          "aliases": [
+            "Palace"
+          ]
+        },
+        {
+          "name": "Everton",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Ipswich Town",
+          "rarity": 85,
+          "aliases": [
+            "Ipswich"
+          ]
+        },
+        {
+          "name": "Leeds United",
+          "rarity": 50,
+          "aliases": [
+            "Leeds"
+          ]
+        },
+        {
+          "name": "Liverpool",
+          "rarity": 10,
+          "aliases": []
+        },
+        {
+          "name": "Manchester City",
+          "rarity": 10,
+          "aliases": [
+            "Man City"
+          ]
+        },
+        {
+          "name": "Manchester United",
+          "rarity": 10,
+          "aliases": [
+            "Man United",
+            "Man Utd"
+          ]
+        },
+        {
+          "name": "Middlesbrough",
+          "rarity": 85,
+          "aliases": [
+            "Boro"
+          ]
+        },
+        {
+          "name": "Norwich City",
+          "rarity": 65,
+          "aliases": [
+            "Norwich"
+          ]
+        },
+        {
+          "name": "Nottingham Forest",
+          "rarity": 50,
+          "aliases": [
+            "Forest",
+            "Notts Forest",
+            "Nottm Forest"
+          ]
+        },
+        {
+          "name": "Oldham Athletic",
+          "rarity": 100,
+          "aliases": [
+            "Oldham"
+          ]
+        },
+        {
+          "name": "Queens Park Rangers",
+          "rarity": 85,
+          "aliases": [
+            "QPR"
+          ]
+        },
+        {
+          "name": "Sheffield United",
+          "rarity": 65,
+          "aliases": [
+            "Sheff Utd",
+            "Sheffield Utd",
+            "Blades"
+          ]
+        },
+        {
+          "name": "Sheffield Wednesday",
+          "rarity": 85,
+          "aliases": [
+            "Sheff Wed",
+            "Wednesday",
+            "Owls"
+          ]
+        },
+        {
+          "name": "Southampton",
+          "rarity": 50,
+          "aliases": [
+            "Saints"
+          ]
+        },
+        {
+          "name": "Tottenham Hotspur",
+          "rarity": 10,
+          "aliases": [
+            "Tottenham",
+            "Spurs"
+          ]
+        },
+        {
+          "name": "Wimbledon",
+          "rarity": 100,
+          "aliases": [
+            "Wimbledon FC"
+          ]
+        }
+      ],
+      "region": "English football",
+      "source_urls": [
+        "https://www.premierleague.com/en/news/59001"
+      ]
+    },
+    {
+      "id": "easyU01",
+      "prompt": "Name a club that won the Champions League between the 1993 and 2025 finals.",
+      "answers": [
+        {
+          "name": "Real Madrid",
+          "rarity": 10,
+          "aliases": [
+            "Real",
+            "Madrid"
+          ]
+        },
+        {
+          "name": "Barcelona",
+          "rarity": 10,
+          "aliases": [
+            "Barca",
+            "FC Barcelona"
+          ]
+        },
+        {
+          "name": "Liverpool",
+          "rarity": 10,
+          "aliases": []
+        },
+        {
+          "name": "Manchester United",
+          "rarity": 25,
+          "aliases": [
+            "Man Utd",
+            "Man United"
+          ]
+        },
+        {
+          "name": "Manchester City",
+          "rarity": 25,
+          "aliases": [
+            "Man City"
+          ]
+        },
+        {
+          "name": "Chelsea",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Bayern Munich",
+          "rarity": 25,
+          "aliases": [
+            "Bayern",
+            "Bayern München"
+          ]
+        },
+        {
+          "name": "Paris Saint-Germain",
+          "rarity": 50,
+          "aliases": [
+            "PSG",
+            "Paris Saint Germain"
+          ]
+        },
+        {
+          "name": "AC Milan",
+          "rarity": 50,
+          "aliases": [
+            "Milan"
+          ]
+        },
+        {
+          "name": "Inter Milan",
+          "rarity": 50,
+          "aliases": [
+            "Inter",
+            "Internazionale"
+          ]
+        },
+        {
+          "name": "Borussia Dortmund",
+          "rarity": 65,
+          "aliases": [
+            "Dortmund",
+            "BVB"
+          ]
+        },
+        {
+          "name": "Juventus",
+          "rarity": 65,
+          "aliases": [
+            "Juve"
+          ]
+        },
+        {
+          "name": "Ajax",
+          "rarity": 85,
+          "aliases": [
+            "Ajax Amsterdam"
+          ]
+        },
+        {
+          "name": "Porto",
+          "rarity": 85,
+          "aliases": [
+            "FC Porto"
+          ]
+        },
+        {
+          "name": "Marseille",
+          "rarity": 100,
+          "aliases": [
+            "Olympique Marseille",
+            "OM"
+          ]
+        }
+      ],
+      "region": "European football",
+      "source_urls": [
+        "https://www.rsssf.org/ec/ec1stats.html"
+      ]
+    },
+    {
+      "id": "easyU02",
+      "prompt": "Name a nation that won the men’s European Championship from 1960 to 2024.",
+      "answers": [
+        {
+          "name": "Spain",
+          "rarity": 10,
+          "aliases": []
+        },
+        {
+          "name": "Germany",
+          "rarity": 10,
+          "aliases": [
+            "West Germany",
+            "FR Germany"
+          ]
+        },
+        {
+          "name": "France",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Italy",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Portugal",
+          "rarity": 50,
+          "aliases": []
+        },
+        {
+          "name": "Netherlands",
+          "rarity": 50,
+          "aliases": [
+            "Holland",
+            "The Netherlands"
+          ]
+        },
+        {
+          "name": "Greece",
+          "rarity": 65,
+          "aliases": []
+        },
+        {
+          "name": "Denmark",
+          "rarity": 85,
+          "aliases": []
+        },
+        {
+          "name": "Soviet Union",
+          "rarity": 100,
+          "aliases": [
+            "USSR",
+            "Soviet Union national team"
+          ]
+        },
+        {
+          "name": "Czechoslovakia",
+          "rarity": 100,
+          "aliases": [
+            "Czechoslovak national team"
+          ]
+        }
+      ],
+      "region": "European football",
+      "source_urls": [
+        "https://www.uefa.com/news/0253-0d81c56ff408-45bf000cd5b6-1000--euro-roll-of-honour/"
+      ]
+    },
+    {
+      "id": "easyU03",
+      "prompt": "Name a club that won the Europa League from its first season (2009/10) through 2024/25.",
+      "answers": [
+        {
+          "name": "Sevilla",
+          "rarity": 10,
+          "aliases": [
+            "Sevilla FC"
+          ]
+        },
+        {
+          "name": "Tottenham Hotspur",
+          "rarity": 25,
+          "aliases": [
+            "Tottenham",
+            "Spurs"
+          ]
+        },
+        {
+          "name": "Manchester United",
+          "rarity": 25,
+          "aliases": [
+            "Man United",
+            "Man Utd"
+          ]
+        },
+        {
+          "name": "Chelsea",
+          "rarity": 25,
+          "aliases": []
+        },
+        {
+          "name": "Atlético Madrid",
+          "rarity": 50,
+          "aliases": [
+            "Atletico",
+            "Atletico de Madrid",
+            "Atleti"
+          ]
+        },
+        {
+          "name": "Atalanta",
+          "rarity": 65,
+          "aliases": [
+            "Atalanta BC"
+          ]
+        },
+        {
+          "name": "Villarreal",
+          "rarity": 65,
+          "aliases": [
+            "Villarreal CF"
+          ]
+        },
+        {
+          "name": "Eintracht Frankfurt",
+          "rarity": 85,
+          "aliases": [
+            "Frankfurt",
+            "Eintracht"
+          ]
+        },
+        {
+          "name": "Porto",
+          "rarity": 100,
+          "aliases": [
+            "FC Porto"
+          ]
+        }
+      ],
+      "region": "European football",
+      "source_urls": [
+        "https://www.uefa.com/uefaeuropaleague/news/0275-152d42886a65-efc6ff0e2d60-1000--uefa-cup-europa-league-roll-of-honour/"
+      ]
+    },
+    {
+      "id": "easyU04",
+      "prompt": "Name a club that finished in the top nine of La Liga in 2024/25.",
+      "answers": [
+        {
+          "name": "Barcelona",
+          "rarity": 10,
+          "aliases": [
+            "Barca",
+            "FC Barcelona"
+          ]
+        },
+        {
+          "name": "Real Madrid",
+          "rarity": 10,
+          "aliases": [
+            "Real",
+            "Madrid"
+          ]
+        },
+        {
+          "name": "Atlético Madrid",
+          "rarity": 25,
+          "aliases": [
+            "Atletico",
+            "Atletico de Madrid",
+            "Atleti"
+          ]
+        },
+        {
+          "name": "Athletic Bilbao",
+          "rarity": 50,
+          "aliases": [
+            "Athletic Club",
+            "Bilbao",
+            "Athletic"
+          ]
+        },
+        {
+          "name": "Villarreal",
+          "rarity": 50,
+          "aliases": [
+            "Villarreal CF"
+          ]
+        },
+        {
+          "name": "Real Betis",
+          "rarity": 65,
+          "aliases": [
+            "Betis"
+          ]
+        },
+        {
+          "name": "Celta Vigo",
+          "rarity": 85,
+          "aliases": [
+            "Celta",
+            "Celta de Vigo"
+          ]
+        },
+        {
+          "name": "Rayo Vallecano",
+          "rarity": 100,
+          "aliases": [
+            "Rayo"
+          ]
+        },
+        {
+          "name": "Osasuna",
+          "rarity": 100,
+          "aliases": [
+            "CA Osasuna"
+          ]
+        }
+      ],
+      "region": "European football",
+      "source_urls": [
+        "https://www.rsssf.org/tabless/span2025.html"
+      ]
     }
   ],
   "daily": {
@@ -2466,15 +3320,12 @@
     },
     "2026-12-08": {
       "match": [
-        "eng18",
-        "eur01",
-        "eng09",
-        "eng11",
-        "eur05",
-        "eng04",
-        "eng16",
-        "eur04",
-        "eng10"
+        "easyE02",
+        "easyU01",
+        "easyE05",
+        "easyE06",
+        "easyU04",
+        "eng05"
       ],
       "xi": {
         "GK": "ex01",
@@ -2492,15 +3343,12 @@
     },
     "2026-12-09": {
       "match": [
-        "eng07",
-        "eur02",
-        "eng14",
-        "eng06",
-        "eur08",
-        "eng19",
-        "eng12",
-        "eur09",
-        "eng03"
+        "easyE03",
+        "easyU02",
+        "easyE04",
+        "easyE01",
+        "easyU03",
+        "eur07"
       ],
       "xi": {
         "GK": "ux01",
@@ -2545,6 +3393,16 @@
     "eur06",
     "eur07",
     "eur08",
-    "eur09"
+    "eur09",
+    "easyE01",
+    "easyE02",
+    "easyE03",
+    "easyE04",
+    "easyE05",
+    "easyE06",
+    "easyU01",
+    "easyU02",
+    "easyU03",
+    "easyU04"
   ]
 }
